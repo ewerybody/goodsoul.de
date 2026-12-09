@@ -6,7 +6,8 @@ Hello, my name is Eric (aka ëRiC or ewerybody) i'm an organism from Laniakea Su
 
 ### Who am I?
 
-**Professionally** - I was a **Special Effects-** and **Technical Artist** for 24 years [on about 30 video game titles](https://www.mobygames.com/person/126735/eric-werner/credits/) until 2025. My last position was **Principal Technical Artist** at [Crytek](https://crytek.com) for 13 years in Frankfurt am Main, Germany.\
+**Professionally** - I was a **Special Effects-** and **Technical Artist** for 24 years [on about 30 video game titles](https://www.mobygames.com/person/126735/eric-werner/credits/) while becoming a more and more a seasoned (**Python**) **Developer**.\
+My last position was **Senior Software Engineer, Localization** at [Mozilla](https://mozilla.org) and before that **Principal Technical Artist** at [Crytek](https://crytek.com) for 13 years in Frankfurt am Main, Germany.\
 "Technical Artist" **What is that?** Here is a pretty comprehensive [video from Riot Games on YouTube about techart](https://youtu.be/kr7XYXMM7-U). So, that might be a lot of things already and frankly it is! I __used__ to do effects and had a kind of catch phrase like "fire, water, smoke, magic, explosions, butterflies" to outline what it's about. But that evolved over destruction simulation, scripting add-ons for 3D tools into full time tool & pipeline programming. Mainly with Python and Qt.
 
 **Privately** - I'm a tinkerer at heart. Since coding is the ultimate tinkering on the computer I do a bit of that but also do 2D, 3D and vector graphics. I’m also into DJing and producing electronic music of the style (deep, jazz, brazil, vocal, tech-) House, Breakbeats, Swing/Jazz and easy listening breaks for many many years now. I did music as well drumming in Berlin in the samba groups drumkitchen and Sussurro do Asfalto. Furthermore I did a bit of [demoscene](https://en.wikipedia.org/wiki/Demoscene) stuff for the group [Brain Control](https://braincontrol.org).
