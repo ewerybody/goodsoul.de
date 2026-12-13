@@ -7,7 +7,7 @@ tags = ["bla", "computer", "list"]
 +++
 
 So, the team I'm now working with had me picking a new company device. As it was kindly suggested, I didn't have any solid XP with it, and thought that'd complete my "collection" of the 3 OSs I accepted the recommendation and chose a MacBook. (Maybe... I now wish they'd have [framework ones](https://frame.work/de/en/laptop13)!)
-I'm quite new to working on a mac. Sure, I did a couple things here and there but working all day on one I did not yet.
+I'm quite new to working on a mac. Sure, I did a couple things here and there but working all day all week on one: yet I did not.
 But I'm open to the experience! So let's dig into it! :)
 
 ### Keyboard/Typing
@@ -76,7 +76,7 @@ I don't mean to hate on the Mac or it's users. I'm quite happy for the machine! 
 
 I'm quite biased tho and some of the prejudgments I had are not completely wiped. The taste is still there that they put most of the energy to keep you within the ecosystem and as soon as you go a little outside, like plugging a non-Apple monitor: shame on you! **You** were **asking** for problems! ;]
 
-Turns out [others are way more concerned](https://evermeet.cx/wiki/Apple%27s_disregard_for_security_and_privacy_is_mind-boggling)! 
+Turns out [others are way more concerned](https://evermeet.cx/wiki/Apple%27s_disregard_for_security_and_privacy_is_mind-boggling)!
 
 Thanks for reading this far! If you have objections, additions or thoughts on this let me know and I'll amend the article accordingly. Also tell me know If you want to stay anonymous or want to be linked.
 
